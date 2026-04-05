@@ -1,4 +1,4 @@
-package org.lupoi.soft_develo_by_testing;/*
+package org.lupoi.soft_develo_by_testing.companyModule;/*
     @author Andrii
     @project Soft_develo_by_Testing
     @class Company

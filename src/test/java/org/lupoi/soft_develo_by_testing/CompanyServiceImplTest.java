@@ -1,9 +1,11 @@
 package org.lupoi.soft_develo_by_testing;
 
 import org.junit.jupiter.api.AfterEach;
-import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.lupoi.soft_develo_by_testing.companyModule.Company;
+import org.lupoi.soft_develo_by_testing.companyModule.CompanyServiceImpl;
+import org.lupoi.soft_develo_by_testing.companyModule.ICompanyService;
 
 import java.util.List;
 
