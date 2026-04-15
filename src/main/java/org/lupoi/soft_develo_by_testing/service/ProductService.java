@@ -12,9 +12,15 @@ import lombok.RequiredArgsConstructor;
 import org.lupoi.soft_develo_by_testing.model.Product;
 import org.lupoi.soft_develo_by_testing.repository.ProductRepository;
 import org.lupoi.soft_develo_by_testing.request.ProductCreateRequest;
+import org.lupoi.soft_develo_by_testing.request.ProductPageRequest;
 import org.lupoi.soft_develo_by_testing.request.ProductUpdateRequest;
 import org.lupoi.soft_develo_by_testing.respons.ApiResponse;
 import org.lupoi.soft_develo_by_testing.respons.BaseMetaData;
+import org.lupoi.soft_develo_by_testing.respons.PaginationMetaData;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PutMapping;
@@ -135,5 +141,36 @@ public class ProductService {
 
     public ApiResponse<BaseMetaData, Product> updateAsApiResponse(ProductUpdateRequest request) {
         return null;
+    }
+
+
+    public ApiResponse<PaginationMetaData, Product> getProductsPage(ProductPageRequest request) {
+
+        Pageable pageable = PageRequest.of(
+                request.page(),
+                request.size(),
+                Sort.by(Sort.Direction.DESC, "id")
+        );
+
+        Page<Product> page = productRepository.findAll(pageable);
+
+        PaginationMetaData metaData = new PaginationMetaData();
+        metaData.setCode(200);
+
+        metaData.setNumber(page.getNumber());
+        metaData.setSize(page.getSize());
+
+        metaData.setTotalElements(page.getTotalElements());
+        metaData.setTotalPages(page.getTotalPages());
+
+        metaData.setFirst(page.isFirst());
+        metaData.setLast(page.isLast());
+
+        // ✅ правильно обробляємо empty
+        if (page.isEmpty()) {
+            metaData.setErrorMessage("No products found");
+        }
+
+        return new ApiResponse<>(metaData, page.getContent());
     }
 }
