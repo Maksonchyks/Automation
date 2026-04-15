@@ -7,6 +7,8 @@ package org.lupoi.soft_develo_by_testing.controller;/*
 */
 
 import org.lupoi.soft_develo_by_testing.model.Product;
+import org.lupoi.soft_develo_by_testing.request.ProductCreateRequest;
+import org.lupoi.soft_develo_by_testing.request.ProductUpdateRequest;
 import org.lupoi.soft_develo_by_testing.service.ProductService;
 import org.springframework.web.bind.annotation.*;
 
@@ -26,6 +28,7 @@ public class ProductController {
         return productService.getAll();
     }
 
+
     @PostMapping
     public Product create(@RequestBody Product product) {
         return productService.create(product);
@@ -38,6 +41,28 @@ public class ProductController {
 
     @DeleteMapping("/{id}")
     public void delete(@PathVariable String id) {
-        productService.delete(id);
+        productService.deleteById(id);
+    }
+
+    //============== request =====================
+    @PostMapping("/dto")
+    public Product insert(@RequestBody ProductCreateRequest request) {
+        return productService.create(request);
+    }
+
+    @PutMapping("/uptade/{id}")
+    public Product edit(@PathVariable String id, @RequestBody Product Product) {
+        return productService.update(id, Product);
+    }
+    //============== request =====================
+    @PutMapping("/dto")
+    public Product edit(@RequestBody ProductUpdateRequest request) {
+        return productService.updateRequest(request);
+    }
+
+
+    @DeleteMapping("delete/{id}")
+    public void deleteProduct(@PathVariable String id) {
+        productService.deleteById(id);
     }
 }
