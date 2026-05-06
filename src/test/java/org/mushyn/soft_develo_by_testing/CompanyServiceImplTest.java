@@ -1,4 +1,4 @@
-package org.lupoi.soft_develo_by_testing;
+package org.mushyn.soft_develo_by_testing;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Assertions;

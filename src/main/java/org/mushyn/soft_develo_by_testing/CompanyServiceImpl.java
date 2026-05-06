@@ -1,4 +1,4 @@
-package org.lupoi.soft_develo_by_testing;/*
+package org.mushyn.soft_develo_by_testing;/*
     @author Andrii
     @project Soft_develo_by_Testing
     @class CompanyServiceImpl
