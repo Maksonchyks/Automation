@@ -1,4 +1,4 @@
-package org.lupoi.soft_develo_by_testing.service;/*
+package org.mushyn.soft_develo_by_testing.service;/*
     @author Andrii
     @project Soft_develo_by_Testing
     @class ProductService
@@ -7,8 +7,8 @@ package org.lupoi.soft_develo_by_testing.service;/*
 */
 
 import lombok.RequiredArgsConstructor;
-import org.lupoi.soft_develo_by_testing.model.Product;
-import org.lupoi.soft_develo_by_testing.repository.ProductRepository;
+import org.mushyn.soft_develo_by_testing.model.Product;
+import org.mushyn.soft_develo_by_testing.repository.ProductRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

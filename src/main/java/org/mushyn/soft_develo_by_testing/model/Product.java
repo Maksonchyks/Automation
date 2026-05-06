@@ -1,4 +1,4 @@
-package org.lupoi.soft_develo_by_testing.model;/*
+package org.mushyn.soft_develo_by_testing.model;/*
     @author Andrii
     @project Soft_develo_by_Testing
     @class Product

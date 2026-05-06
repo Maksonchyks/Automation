@@ -1,4 +1,4 @@
-package org.lupoi.soft_develo_by_testing;/*
+package org.mushyn.soft_develo_by_testing;/*
     @author Andrii
     @project Soft_develo_by_Testing
     @class ProductServiceTest
@@ -8,9 +8,9 @@ package org.lupoi.soft_develo_by_testing;/*
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.lupoi.soft_develo_by_testing.model.Product;
-import org.lupoi.soft_develo_by_testing.repository.ProductRepository;
-import org.lupoi.soft_develo_by_testing.service.ProductService;
+import org.mushyn.soft_develo_by_testing.model.Product;
+import org.mushyn.soft_develo_by_testing.repository.ProductRepository;
+import org.mushyn.soft_develo_by_testing.service.ProductService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 

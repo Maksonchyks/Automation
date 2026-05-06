@@ -1,4 +1,4 @@
-package org.lupoi.soft_develo_by_testing.controller;/*
+package org.mushyn.soft_develo_by_testing.controller;/*
     @author Andrii
     @project Soft_develo_by_Testing
     @class ProductController
@@ -6,8 +6,8 @@ package org.lupoi.soft_develo_by_testing.controller;/*
     @since 05.04.2026 - 23.57
 */
 
-import org.lupoi.soft_develo_by_testing.model.Product;
-import org.lupoi.soft_develo_by_testing.service.ProductService;
+import org.mushyn.soft_develo_by_testing.model.Product;
+import org.mushyn.soft_develo_by_testing.service.ProductService;
 import org.springframework.web.bind.annotation.*;
 
 import lombok.RequiredArgsConstructor;
